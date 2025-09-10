@@ -1,0 +1,15 @@
+{
+  "name": "health-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^6.5.0",
+    "ethers": "^6.11.0",
+    "dotenv": "^16.4.0",
+    "crypto-js": "^4.1.1"
+  }
+}
